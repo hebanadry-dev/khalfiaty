@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أداة أكواد الفتح</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0e0e12; color: #f2f2f5;
+         font-family: "Noto Kufi Arabic", "Segoe UI", Tahoma, sans-serif; line-height: 1.7; }
+  .wrap { max-width: 620px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: #9a9aa6; font-size: 13px; margin: 0 0 22px; }
+  label { display: block; font-size: 13px; color: #9a9aa6; margin: 18px 0 6px; }
+  input { width: 100%; background: #1b1b22; border: 1px solid #2a2a33; border-radius: 14px;
+          color: #fff; padding: 13px 14px; font-size: 15px; }
+  input:focus { outline: none; border-color: #ffc24b; }
+  button { width: 100%; margin-top: 20px; background: #ffc24b; color: #12100a; border: 0;
+           border-radius: 28px; padding: 15px; font-size: 16px; font-weight: 700; }
+  button:disabled { opacity: .5; }
+  .card { background: #1b1b22; border-radius: 18px; padding: 16px; margin-top: 18px; }
+  .code { font-family: ui-monospace, monospace; font-size: 12px; word-break: break-all;
+          color: #ffd06e; direction: ltr; text-align: left; }
+  .note { color: #6f6f7a; font-size: 12px; margin-top: 26px; }
+  .ok { color: #7ed9a6; font-size: 13px; margin-top: 10px; }
+  .err { color: #ff8a80; font-size: 13px; margin-top: 10px; }
+  .row { display: flex; gap: 10px; }
+  .row button { margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>أداة أكواد الفتح</h1>
+  <p class="sub">تحوّل كود الجهاز بتاع المشتري + اسم الحزمة لكود فتح. كل حاجة بتحصل على الموبايل ده، مفيش أي حاجة بتتبعت لأي سيرفر.</p>
+
+  <label for="key">المفتاح السري (تحطه مرة واحدة بس ويفضل محفوظ على الموبايل)</label>
+  <input id="key" type="password" placeholder="64 حرف" autocomplete="off" spellcheck="false">
+
+  <label for="pack">اسم الحزمة (pack id)</label>
+  <input id="pack" placeholder="مثال: paid-anime" autocomplete="off" spellcheck="false">
+
+  <label for="device">كود جهاز المشتري</label>
+  <input id="device" placeholder="مثال: K7F-9QD" autocomplete="off" spellcheck="false">
+
+  <button id="go">اعمل كود الفتح</button>
+  <div id="msg"></div>
+
+  <div class="card" id="out" style="display:none">
+    <div style="font-size:13px;color:#9a9aa6">كود الفتح — ابعته للمشتري زي ما هو</div>
+    <div class="code" id="code"></div>
+    <button id="copy" style="background:#26ffffff;color:#fff;margin-top:14px">انسخ الكود</button>
+  </div>
+
+  <p class="note">لو ضيّعت المفتاح السري، الأكواد القديمة هتفضل شغالة بس مش هتقدر تعمل أكواد جديدة غير بمفتاح جديد، والمفتاح الجديد لازم يتحط في التطبيق بإصدار جديد.</p>
+</div>
+<script>
+const STORE = 'khalfiaty_signing_key';
+const X = 'WyrsFexxmKIGKNVaxxl_KXe1NeDqIslHMvz_MSSxTxM';
+const Y = 'OE-USwIoKi7xPaQ8JHvQ3dbpFVPazfXtCuKIbHduUSw';
+
+const $ = (id) => document.getElementById(id);
+
+const saved = localStorage.getItem(STORE);
+if (saved) { $('key').value = saved; }
+
+function b64uToBytes(s) {
+  s = s.replace(/-/g, '+').replace(/_/g, '/');
+  while (s.length % 4) s += '=';
+  const bin = atob(s);
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+function bytesToB64u(bytes) {
+  let bin = '';
+  bytes.forEach((b) => { bin += String.fromCharCode(b); });
+  return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+function hexToBytes(hex) {
+  const out = new Uint8Array(hex.length / 2);
+  for (let i = 0; i < out.length; i++) out[i] = parseInt(hex.substr(i * 2, 2), 16);
+  return out;
+}
+function derEncode(raw) {
+  const r = raw.slice(0, 32), s = raw.slice(32);
+  const trim = (v) => {
+    let i = 0;
+    while (i < v.length - 1 && v[i] === 0) i++;
+    let out = v.slice(i);
+    if (out[0] & 0x80) { const withZero = new Uint8Array(out.length + 1); withZero.set(out, 1); out = withZero; }
+    return out;
+  };
+  const rr = trim(r), ss = trim(s);
+  const body = new Uint8Array(2 + rr.length + 2 + ss.length);
+  body[0] = 0x02; body[1] = rr.length; body.set(rr, 2);
+  body[2 + rr.length] = 0x02; body[3 + rr.length] = ss.length; body.set(ss, 3 + rr.length);
+  const out = new Uint8Array(body.length + 2);
+  out[0] = 0x30; out[1] = body.length; out.set(body, 2);
+  return out;
+}
+
+async function makeCode(scalarHex, packId, deviceCode) {
+  const clean = deviceCode.replace(/-/g, '').trim().toUpperCase();
+  const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(clean)));
+  const dev = Array.from(digest.slice(0, 4)).map((b) => b.toString(16).padStart(2, '0')).join('');
+  const day = Math.floor(Date.now() / 86400000);
+  const message = 'v1|pack=' + packId + '|dev=' + dev + '|day=' + day;
+  const key = await crypto.subtle.importKey('jwk',
+    { kty: 'EC', crv: 'P-256', x: X, y: Y, d: bytesToB64u(hexToBytes(scalarHex)) },
+    { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
+  const raw = new Uint8Array(await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, key,
+    new TextEncoder().encode(message)));
+  return btoa(String.fromCharCode(...derEncode(raw)));
+}
+
+$('go').addEventListener('click', async () => {
+  const key = $('key').value.trim().toLowerCase().replace(/[^0-9a-f]/g, '');
+  const pack = $('pack').value.trim();
+  const device = $('device').value.trim();
+  const msg = $('msg');
+  msg.className = 'err';
+  if (key.length !== 64) { msg.textContent = 'المفتاح السري لازم يكون 64 حرف.'; return; }
+  if (!pack) { msg.textContent = 'اكتب اسم الحزمة.'; return; }
+  if (device.replace(/-/g, '').length < 6) { msg.textContent = 'كود الجهاز لازم يكون 6 حروف.'; return; }
+  try {
+    const code = await makeCode(key, pack, device);
+    localStorage.setItem(STORE, key);
+    $('code').textContent = code;
+    $('out').style.display = 'block';
+    msg.className = 'ok';
+    msg.textContent = 'تم. الكود بيتفتح على الموبايل اللي كوده ' + device.toUpperCase() + ' بس.';
+  } catch (e) {
+    msg.textContent = 'حصل خطأ: ' + e.message;
+  }
+});
+
+$('copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText($('code').textContent);
+    $('copy').textContent = 'اتنسخ';
+  } catch (e) {
+    $('copy').textContent = 'انسخه بإيدك';
+  }
+});
+</script>
+</body>
+</html>
