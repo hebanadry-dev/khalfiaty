@@ -1,5 +1,5 @@
 {
- "version": 1798494389,
+ "version": 1798494490,
  "generated": "2026-12-28T21:38:59Z",
  "categories": [
   {
@@ -85,10 +85,6 @@
      "price": 0
     },
     {
-     "file": "wallpapers/4k-free/04.webp",
-     "price": 0
-    },
-    {
      "file": "wallpapers/4k-free/05.webp",
      "price": 0
     },
@@ -168,6 +164,12 @@
      "id": "4k-07",
      "price": 10,
      "thumb": "paid/thumbs/4k-07.webp",
+     "wraps": []
+    },
+    {
+     "id": "4k-08",
+     "price": 10,
+     "thumb": "paid/thumbs/4k-08.webp",
      "wraps": []
     }
    ]
