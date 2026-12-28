@@ -1,0 +1,196 @@
+{
+ "version": 1798493939,
+ "generated": "2026-12-28T21:38:59Z",
+ "categories": [
+  {
+   "id": "din",
+   "name": "Religious",
+   "name_ar": "\u062f\u064a\u0646\u064a",
+   "paid": false,
+   "price": 0,
+   "images": [
+    {
+     "file": "wallpapers/din/01.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/din/02.webp",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "nature",
+   "name": "Nature",
+   "name_ar": "\u0637\u0628\u064a\u0639\u0629",
+   "paid": false,
+   "price": 0,
+   "images": [
+    {
+     "file": "wallpapers/nature/01.webp",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "art",
+   "name": "Art",
+   "name_ar": "\u0641\u0646\u064a",
+   "paid": false,
+   "price": 0,
+   "images": [
+    {
+     "file": "wallpapers/art/01.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/art/02.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/art/03.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/art/04.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/art/05.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/art/06.webp",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "4k-free",
+   "name": "4K Free",
+   "name_ar": "4K \u0645\u062c\u0627\u0646\u064a",
+   "paid": false,
+   "price": 0,
+   "images": [
+    {
+     "file": "wallpapers/4k-free/01.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/4k-free/02.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/4k-free/03.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/4k-free/04.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/4k-free/05.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/4k-free/06.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/4k-free/07.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/4k-free/08.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/4k-free/09.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/4k-free/10.webp",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "4k",
+   "name": "4K",
+   "name_ar": "4K",
+   "paid": true,
+   "price": 10,
+   "images": [
+    {
+     "id": "4k-01",
+     "price": 10,
+     "thumb": "paid/thumbs/4k-01.webp",
+     "wraps": []
+    },
+    {
+     "id": "4k-02",
+     "price": 10,
+     "thumb": "paid/thumbs/4k-02.webp",
+     "wraps": []
+    },
+    {
+     "id": "4k-03",
+     "price": 10,
+     "thumb": "paid/thumbs/4k-03.webp",
+     "wraps": []
+    },
+    {
+     "id": "4k-04",
+     "price": 10,
+     "thumb": "paid/thumbs/4k-04.webp",
+     "wraps": []
+    },
+    {
+     "id": "4k-05",
+     "price": 10,
+     "thumb": "paid/thumbs/4k-05.webp",
+     "wraps": []
+    },
+    {
+     "id": "4k-06",
+     "price": 10,
+     "thumb": "paid/thumbs/4k-06.webp",
+     "wraps": []
+    },
+    {
+     "id": "4k-07",
+     "price": 10,
+     "thumb": "paid/thumbs/4k-07.webp",
+     "wraps": []
+    }
+   ]
+  },
+  {
+   "id": "paid-cute",
+   "name": "Cute",
+   "name_ar": "\u0643\u064a\u0648\u062a",
+   "paid": true,
+   "price": 10,
+   "images": [
+    {
+     "id": "paid-cute-01",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-01.webp",
+     "wraps": []
+    },
+    {
+     "id": "paid-cute-02",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-02.webp",
+     "wraps": []
+    },
+    {
+     "id": "paid-cute-03",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-03.webp",
+     "wraps": []
+    }
+   ]
+  }
+ ]
+}
