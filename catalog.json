@@ -1,5 +1,5 @@
 {
- "version": 1798530417,
+ "version": 1798530783,
  "generated": "2026-12-28T21:38:59Z",
  "categories": [
   {
@@ -206,14 +206,7 @@
      "price": 10,
      "thumb": "paid/thumbs/anim-01.webp",
      "animated": true,
-     "wraps": [
-      {
-       "s": "3mlahyhr3JpHnU9Da4qfCg==",
-       "i": "vQq5QWXiAsHJbDCK",
-       "c": "s45UmhyHnEm1+F7xO20gsQcTcjkM02O3hif2oQ9VbtnZMJEZ+oRhKlnlK3X6Ipe6Xh4EEzXznA==",
-       "k": 300000
-      }
-     ]
+     "wraps": []
     },
     {
      "id": "anim-02",
