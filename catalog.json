@@ -1,5 +1,5 @@
 {
- "version": 1798514748,
+ "version": 1798530354,
  "generated": "2026-12-28T21:38:59Z",
  "categories": [
   {
@@ -190,6 +190,36 @@
      "id": "paid-cute-03",
      "price": 10,
      "thumb": "paid/thumbs/paid-cute-03.webp",
+     "wraps": []
+    }
+   ]
+  },
+  {
+   "id": "anim",
+   "name": "Animated",
+   "name_ar": "\u0645\u062a\u062d\u0631\u0643\u0629",
+   "paid": true,
+   "price": 10,
+   "images": [
+    {
+     "id": "anim-01",
+     "price": 10,
+     "thumb": "paid/thumbs/anim-01.webp",
+     "animated": true,
+     "wraps": []
+    },
+    {
+     "id": "anim-02",
+     "price": 10,
+     "thumb": "paid/thumbs/anim-02.webp",
+     "animated": true,
+     "wraps": []
+    },
+    {
+     "id": "anim-03",
+     "price": 10,
+     "thumb": "paid/thumbs/anim-03.webp",
+     "animated": true,
      "wraps": []
     }
    ]
