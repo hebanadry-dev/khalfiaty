@@ -1,5 +1,5 @@
 {
- "version": 1798530783,
+ "version": 1798530821,
  "generated": "2026-12-28T21:38:59Z",
  "categories": [
   {
@@ -61,6 +61,14 @@
     },
     {
      "file": "wallpapers/art/06.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/art/07.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/art/08.webp",
      "price": 0
     }
    ]
@@ -191,6 +199,11 @@
      "price": 10,
      "thumb": "paid/thumbs/paid-cute-03.webp",
      "wraps": []
+    },
+    {
+     "file": "wallpapers/paid-cute/04.webp",
+     "price": 0,
+     "free": true
     }
    ]
   },
@@ -219,6 +232,20 @@
      "id": "anim-03",
      "price": 10,
      "thumb": "paid/thumbs/anim-03.webp",
+     "animated": true,
+     "wraps": []
+    },
+    {
+     "id": "anim-04",
+     "price": 10,
+     "thumb": "paid/thumbs/anim-04.webp",
+     "animated": true,
+     "wraps": []
+    },
+    {
+     "id": "anim-05",
+     "price": 10,
+     "thumb": "paid/thumbs/anim-05.webp",
      "animated": true,
      "wraps": []
     }
