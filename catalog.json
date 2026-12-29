@@ -1,5 +1,5 @@
 {
- "version": 1798514644,
+ "version": 1798514748,
  "generated": "2026-12-28T21:38:59Z",
  "categories": [
   {
@@ -121,14 +121,7 @@
      "id": "4k-01",
      "price": 10,
      "thumb": "paid/thumbs/4k-01.webp",
-     "wraps": [
-      {
-       "s": "MXYSKZOV0IDXX7+Au/HyTA==",
-       "i": "ihcMYrhe51dL9kxv",
-       "c": "T7WNrENwVfBHUyU2e60jtxkaQ+nYXOEec5W3nBmEZy37D1qP/9N1RN4Df0y0QCqO/OQtv45G6S8=",
-       "k": 300000
-      }
-     ]
+     "wraps": []
     },
     {
      "id": "4k-02",
