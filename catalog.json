@@ -1,5 +1,5 @@
 {
- "version": 1798619181,
+ "version": 1798620339,
  "generated": "2026-12-28T21:38:59Z",
  "categories": [
   {
@@ -15,6 +15,10 @@
     },
     {
      "file": "wallpapers/din/02.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/din/03.webp",
      "price": 0
     }
    ]
@@ -69,6 +73,18 @@
     },
     {
      "file": "wallpapers/art/08.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/art/09.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/art/10.webp",
+     "price": 0
+    },
+    {
+     "file": "wallpapers/art/11.webp",
      "price": 0
     }
    ]
@@ -227,6 +243,42 @@
      "id": "paid-cute-08",
      "price": 10,
      "thumb": "paid/thumbs/paid-cute-08.webp",
+     "wraps": []
+    },
+    {
+     "id": "paid-cute-09",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-09.webp",
+     "wraps": []
+    },
+    {
+     "id": "paid-cute-10",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-10.webp",
+     "wraps": []
+    },
+    {
+     "id": "paid-cute-11",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-11.webp",
+     "wraps": []
+    },
+    {
+     "id": "paid-cute-12",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-12.webp",
+     "wraps": []
+    },
+    {
+     "id": "paid-cute-13",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-13.webp",
+     "wraps": []
+    },
+    {
+     "id": "paid-cute-14",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-14.webp",
      "wraps": []
     }
    ]
