@@ -1,5 +1,5 @@
 {
- "version": 1798620992,
+ "version": 1798621161,
  "generated": "2026-12-28T21:38:59Z",
  "categories": [
   {
@@ -200,6 +200,18 @@
      "price": 10,
      "thumb": "paid/thumbs/4k-10.webp",
      "wraps": []
+    },
+    {
+     "id": "4k-11",
+     "price": 10,
+     "thumb": "paid/thumbs/4k-11.webp",
+     "wraps": []
+    },
+    {
+     "id": "4k-12",
+     "price": 10,
+     "thumb": "paid/thumbs/4k-12.webp",
+     "wraps": []
     }
    ]
   },
@@ -292,6 +304,24 @@
      "price": 10,
      "thumb": "paid/thumbs/paid-cute-14.webp",
      "wraps": []
+    },
+    {
+     "id": "paid-cute-free-05",
+     "file": "wallpapers/paid-cute/05.webp",
+     "price": 0,
+     "free": true
+    },
+    {
+     "id": "paid-cute-free-06",
+     "file": "wallpapers/paid-cute/06.webp",
+     "price": 0,
+     "free": true
+    },
+    {
+     "id": "paid-cute-free-07",
+     "file": "wallpapers/paid-cute/07.webp",
+     "price": 0,
+     "free": true
     }
    ]
   },
