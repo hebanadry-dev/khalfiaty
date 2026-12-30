@@ -1,5 +1,5 @@
 {
- "version": 1798621331,
+ "version": 1798621460,
  "generated": "2026-12-28T21:38:59Z",
  "categories": [
   {
@@ -349,17 +349,19 @@
     },
     {
      "id": "anim-04",
-     "price": 10,
-     "thumb": "paid/thumbs/anim-04.webp",
+     "file": "wallpapers/anim/04.mp4",
+     "price": 0,
      "animated": true,
-     "wraps": []
+     "free": true,
+     "thumb": "paid/thumbs/anim-04.webp"
     },
     {
      "id": "anim-05",
-     "price": 10,
-     "thumb": "paid/thumbs/anim-05.webp",
+     "file": "wallpapers/anim/05.mp4",
+     "price": 0,
      "animated": true,
-     "wraps": []
+     "free": true,
+     "thumb": "paid/thumbs/anim-05.webp"
     }
    ]
   }
