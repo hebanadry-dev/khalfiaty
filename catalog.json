@@ -1,5 +1,5 @@
 {
- "version": 1798621161,
+ "version": 1798621331,
  "generated": "2026-12-28T21:38:59Z",
  "categories": [
   {
@@ -187,12 +187,6 @@
      "id": "4k-08",
      "price": 10,
      "thumb": "paid/thumbs/4k-08.webp",
-     "wraps": []
-    },
-    {
-     "id": "4k-09",
-     "price": 10,
-     "thumb": "paid/thumbs/4k-09.webp",
      "wraps": []
     },
     {
