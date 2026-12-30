@@ -1,5 +1,5 @@
 {
- "version": 1798533541,
+ "version": 1798619181,
  "generated": "2026-12-28T21:38:59Z",
  "categories": [
   {
@@ -204,6 +204,30 @@
      "file": "wallpapers/paid-cute/04.webp",
      "price": 0,
      "free": true
+    },
+    {
+     "id": "paid-cute-05",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-05.webp",
+     "wraps": []
+    },
+    {
+     "id": "paid-cute-06",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-06.webp",
+     "wraps": []
+    },
+    {
+     "id": "paid-cute-07",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-07.webp",
+     "wraps": []
+    },
+    {
+     "id": "paid-cute-08",
+     "price": 10,
+     "thumb": "paid/thumbs/paid-cute-08.webp",
+     "wraps": []
     }
    ]
   },
