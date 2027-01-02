@@ -1,5 +1,5 @@
 {
- "version": 1798889290,
+ "version": 1798889499,
  "generated": "2026-12-28T21:38:59Z",
  "categories": [
   {
@@ -220,7 +220,14 @@
      "id": "paid-cute-01",
      "price": 10,
      "thumb": "paid/thumbs/paid-cute-01.webp",
-     "wraps": []
+     "wraps": [
+      {
+       "s": "FGoEdNxSqhXkosDe2RYoig==",
+       "i": "nCwF5zhKjeX25KGs",
+       "c": "43OG9yA79R0VVsuxDLa6jPXnEDRB7d29jGjZFNSoeb5PKxyI43bqkwMpJoU8NPLN9iYX1r7QqBo=",
+       "k": 300000
+      }
+     ]
     },
     {
      "id": "paid-cute-02",
